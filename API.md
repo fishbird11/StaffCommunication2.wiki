@@ -27,11 +27,11 @@ If you are creating a chat message for any chat except staffmessage, you have 3 
 ChatType chatType<br>
 Player player<br>
 String message<br>
-
-If you are creating a chat message for staffmessage, there are 4:
-ChatType chatType (ChatType.STAFF_MESSAGE)
-Player player
-Player receiver
-String message
-
+<br>
+If you are creating a chat message for staffmessage, there are 4:<br>
+ChatType chatType (ChatType.STAFF_MESSAGE)<br>
+Player player<br>
+Player receiver<br>
+String message<br>
+<br>
 Please note that if you only specify 1 player for the ChatType STAFF_MESSAGE, it will assume that that player is the receiver too.
