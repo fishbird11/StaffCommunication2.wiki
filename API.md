@@ -6,7 +6,7 @@
 
 This event is called when someone uses one of StaffCommunication's chats. The chats are: Staff, Admin, Broadcast, StaffBroadcast, and AdminBroadcast.<br>
 <br>
-Variables:
+Variables:<br>
 ChatType chatType<br>
 Player sender<br>
 String message<br>
