@@ -1,5 +1,3 @@
-# Commands and Permissions
-
 | Command                     | Permission                 | Description                                        |
 |-----------------------------|----------------------------|----------------------------------------------------|
 | /sc <message>               | staffcommunication.sc.use  | Use the staff chat                                 |
