@@ -1,6 +1,6 @@
 | Command                     | Permission                 | Description                                        |
 |-----------------------------|----------------------------|----------------------------------------------------|
-| /sc <message>               | staffcommunication.sc.use  | Use the staff chat                                 |
+| /sc \<message\>               | staffcommunication.sc.use  | Use the staff chat                                 |
 | /ac <message>               | staffcommunication.ac.use  | Use the admin chat                                 |
 | /bc <message>               | staffcommunication.bc.use  | Use the broadcast                                  |
 | /sbc <message>              | staffcommunication.sbc.use | Use the staff broadcast                            |
