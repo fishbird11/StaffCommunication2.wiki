@@ -8,12 +8,12 @@ Choose the version you are upgrading from
 
 ### Adding toggle messages
 First, you need to add the toggle messages. You can do this by adding the following code WITHIN the messages section of the config file. 
-`toggles:`<br>
-` &nbsp staff:`<br>
-` &nbsp &nbsp &nbsp enable: "yourMessage"`<br>
-` &nbsp &nbsp &nbsp disable: "yourMessage"`<br>
-` &nbsp admin:`<br>
-` &nbsp &nbsp &nbsp enable: "yourMessage"`<br>
-` &nbsp &nbsp &nbsp disable: "yourMessage"`<br>
+<br>`toggles:`<br>
+ &nbsp; &nbsp; `staff:`<br>
+ &nbsp; &nbsp; &nbsp; &nbsp; `enable: "yourMessage"`<br>
+ &nbsp; &nbsp; &nbsp; &nbsp; `disable: "yourMessage"`<br>
+ &nbsp; &nbsp; `admin:`<br>
+ &nbsp; &nbsp; &nbsp; &nbsp; `enable: "yourMessage"`<br>
+ &nbsp; &nbsp; &nbsp; &nbsp; `disable: "yourMessage"`<br>
 
 </details>
